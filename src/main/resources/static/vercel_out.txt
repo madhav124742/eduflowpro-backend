@@ -1,0 +1,24 @@
+Retrieving project…
+The `name` property in vercel.json is deprecated (https://vercel.link/name-prop)
+Deploying madhavnagpal04-2828s-projects/eduflowpro
+Uploading [--------------------] (0.0B/154B)
+Uploading [====================] (154.0B/154B)
+Inspect: https://vercel.com/madhavnagpal04-2828s-projects/eduflowpro/7ZXnNhiq1dSNXzWWvLn3cRxZFWbC [2s]
+Production: https://eduflowpro-md7u3v6jy-madhavnagpal04-2828s-projects.vercel.app [2s]
+https://eduflowpro-md7u3v6jy-madhavnagpal04-2828s-projects.vercel.appBuilding...
+Building...
+Building: Running build in Washington, D.C., USA (East) – iad1
+Building: Build machine configuration: 2 cores, 8 GB
+Building: Retrieving list of deployment files...
+Building: Previous build caches not available.
+Building: Downloading 5 deployment files...
+Building: Running "vercel build"
+Building: Vercel CLI 50.32.4
+Building: Build Completed in /vercel/output [19ms]
+[2K[1A[2K[GProduction: https://eduflowpro-md7u3v6jy-madhavnagpal04-2828s-projects.vercel.app [8s]
+Completing...
+Aliased: https://eduflowpro.vercel.app [8s]
+
+Common next commands:
+- `vercel inspect eduflowpro-md7u3v6jy-madhavnagpal04-2828s-projects.vercel.app --logs`
+- `vercel redeploy eduflowpro-md7u3v6jy-madhavnagpal04-2828s-projects.vercel.app`
